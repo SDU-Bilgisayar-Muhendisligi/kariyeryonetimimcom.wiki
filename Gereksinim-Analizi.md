@@ -1,0 +1,28 @@
+# Gereksinimler
+1. Kayıt ol (Abdulbaki bayram)
+2. Giriş yap (Abdulbaki bayram)
+3. Profil oluşturma (Abdulbaki bayram)
+4. Kişileri Ekleme (Abdulbaki bayram)
+5. İş Filtreleme (Abdulbaki bayram)
+6. İş başvurusu (Kağan Koyuncu)
+7. Etkinlik Sayfası Oluşturma (Kağan Koyuncu)
+8. Etkinliğe Yorum yapma (Kağan Koyuncu)
+9. Şirket Sayfası Oluşturma (Kağan Koyuncu)
+10. Şirketlerin Gönderi Paylaşması (Kağan Koyuncu)
+11. Şirket Çalışanlarını görüntüleme (Abdullah Mert Ulusoy)
+12. Çalışanların Güncellenmesi (Abdullah Mert Ulusoy)
+13. Grup Oluşturma (Abdullah Mert Ulusoy)
+14. Grup Üyelerini Görüntüleme (Abdullah Mert Ulusoy)
+15. Gönderi Paylaşma (Abdullah Mert Ulusoy)
+16. İş İlanlarını Görüntüleme (Haydar Özlük)
+17. Mesaj atmak (Haydar Özlük)
+18. Gönderi Silme (Haydar Özlük)
+19. Bildirim (Haydar Özlük)
+20. Arama (Haydar Özlük)
+
+# Gereksinim Dağılımları
+
+1. [Abdulbaki Bayram'ın Gereksinimleri](https://github.com/SDU-Bilgisayar-Muhendisligi/kariyeryonetimimcom/wiki/Abdulbaki-Bayram-Gereksinimler)
+2. [Abdullah Mert Ulusoy'un Gereksinimleri](https://github.com/SDU-Bilgisayar-Muhendisligi/kariyeryonetimimcom/wiki/Abdullah-Mert-Ulusoy-Gereksinimler)
+3. [Haydar Özlük'ün Gereksinimleri](https://github.com/SDU-Bilgisayar-Muhendisligi/kariyeryonetimimcom/wiki/Haydar-%C3%96zl%C3%BCk-Gereksinimler)
+4. [Kağan Koyuncu'nun Gereksinimleri](https://github.com/SDU-Bilgisayar-Muhendisligi/kariyeryonetimimcom/wiki/Ka%C4%9Fan-Koyuncu-Gereksinimler)
