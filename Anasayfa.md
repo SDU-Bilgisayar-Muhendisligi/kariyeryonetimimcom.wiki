@@ -9,4 +9,14 @@
 **Grup Adı**: Murder
 
 **Proje Ekibi**: Kağan, Haydar, Baki, Abdullah
+1. [Proje Planı](https://github.com/SDU-Bilgisayar-Muhendisligi/kariyeryonetimimcom/wiki/Proje-Plan%C4%B1)
+2. [Gereksinim Analizi](https://github.com/SDU-Bilgisayar-Muhendisligi/kariyeryonetimimcom/wiki/Gereksinim-Analizi)
+3. [Durum Diyagramı](https://github.com/SDU-Bilgisayar-Muhendisligi/kariyeryonetimimcom/wiki)
+4. [Durum Senaryoları](https://github.com/SDU-Bilgisayar-Muhendisligi/kariyeryonetimimcom/wiki)
+5. [Veritabanı Diyagramı](https://github.com/SDU-Bilgisayar-Muhendisligi/kariyeryonetimimcom/wiki)
+6. [Front-End](https://github.com/SDU-Bilgisayar-Muhendisligi/kariyeryonetimimcom/wiki)
+7. [Back-End](https://github.com/SDU-Bilgisayar-Muhendisligi/kariyeryonetimimcom/wiki)
+8. [Test](https://github.com/SDU-Bilgisayar-Muhendisligi/kariyeryonetimimcom/wiki)
+9. [Geliştirici ve Kullanıcı Dökümantasyonları](https://github.com/SDU-Bilgisayar-Muhendisligi/kariyeryonetimimcom/wiki)
+10. [Sunum](https://github.com/SDU-Bilgisayar-Muhendisligi/kariyeryonetimimcom/wiki)
 
