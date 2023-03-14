@@ -11,7 +11,7 @@ ile gerçekleştirilir.
 Fotoğrafını, deneyimlerini, İlgi alanlarını, iletişim bilgilerini ekleyerek oluşturmasını sağlar.
 Bu gereksinim, eklediği bilgileri istediği zaman değiştirmesine imkan sağlar.
 
-4. Takip etme : Sisteme kayıtlı olan bir kullanıcının diğer kullanıcılar tarafından takip edilmesine ve
+4.Takip etme : Sisteme kayıtlı olan bir kullanıcının diğer kullanıcılar tarafından takip edilmesine ve
 diğer kullanıcıları takip etmesine imkan sağlar. İstenildiği zaman takipten çıkabilceğimiz gibi 
 geri takip yapabilmemize de olanak sağlar.
 
