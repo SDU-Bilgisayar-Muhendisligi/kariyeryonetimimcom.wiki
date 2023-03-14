@@ -1,8 +1,8 @@
-_****16-Gönderi Paylaşma:****_ Kullanıcıların; Fotoğraf, Video, Metin formatında; çeşitli konularda veya yeni bir işe başlama, iş yerinden ayrılma gibi kariyerlerinde olan gelişmelerin bilgisini insanlara aktarılmasını sağlayan alandır.
+_****16-İş İlanlarını Görüntüleme:****_ Girdiğiniz kriterlere uygun olacak şekilde sizlere işverenler tarafından açılmış olan iş ilanların görüntülendiği bölümdür.
 
-_****17-İş İlanlarını Görüntüleme:****_ Girdiğiniz kriterlere uygun olacak şekilde sizlere işverenler tarafından açılmış olan iş ilanların görüntülendiği bölümdür.
+_****17-Mesaj Atmak:****_ İnsanların birbirleriyle diğer insanların göremeyeceği şekilde konuşma yapabilmelerini sağlayan alandır. Bu bölümün amacı ya merak ettiğiniz, konuşmak istediğiniz insan ile bilgi almak veya bilgi paylaşmak. Veyahutta başvurduğunuz bir iş ilanında sizi işe almaktan görevli personelin sizlere ulaşabileceği noktalardan birisi olmasıdır. 
 
-_****18-Mesaj Atmak:****_ İnsanların birbirleriyle diğer insanların göremeyeceği şekilde konuşma yapabilmelerini sağlayan alandır. Bu bölümün amacı ya merak ettiğiniz, konuşmak istediğiniz insan ile bilgi almak veya bilgi paylaşmak. Veyahutta başvurduğunuz bir iş ilanında sizi işe almaktan görevli personelin sizlere ulaşabileceği noktalardan birisi olmasıdır. 
+_****18-Gönderi Silme:****_ Paylaştığımız bir gönderide değişiklik olduğunda veya aslında paylaşmak istediğimiz bilginin o olmadığını yanlışlıkla paylaştığımızı anladığımızda kaldırmak isteriz. Bu bölüm bizlere paylaşmış olduğumuz gönderileri silme şansı tanıyacak.
 
 _****19-Bildirim Bölümü:****_ Günümüzde birçok bilgiye boğulduğumuz bir süreçten geçtiğimizi düşünürsek bizler için önemli olan bilgilerin süzüldüğü ve sadece onları görebildiğimiz bir alan olması lazım. Bu alan tam da o sürecin çok iyi yönetilmesini sağlayacak. Bu alanda sizlerin profilini merak edip sizleri takip edenleri, başvurduğunuz işlerin sonucunun ne olduğunu, sizlere insanların mesaj atıp atmadığını ve sizler için uygun olabilecek takip edebileceğiniz insanların, iş ilanlarının sunulduğu alandır.
 
