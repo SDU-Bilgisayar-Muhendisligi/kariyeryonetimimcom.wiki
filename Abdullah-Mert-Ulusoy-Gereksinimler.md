@@ -6,4 +6,4 @@ _**3.Grup Oluşturma**_ : Gruplar, aynı sektörde yer alan veya benzer ilgi ala
 
 _**4.Grup Üyelerini Görüntüleme**_ : Gruplara hangi kullanıcıların üye olduğunu görüntüleyebilirsiniz.
 
-_**5.Gönderi Paylaşma**_ : Kariyerinizde meydana gelen bir değişimi ,bir konu hakkındaki düşüncelerinizi ve bunun gibi diğer pek çok şeyi topluluk üyelerimiz ile paylaşabilirsiniz.
+_**5.Gönderi Paylaşma**_ : Kariyerinizde meydana gelen bir değişimi ,bir konu hakkındaki düşüncelerinizi ve bunun gibi diğer pek çok şeyi topluluk üyelerimiz ile paylaşabilirsiniz. 
