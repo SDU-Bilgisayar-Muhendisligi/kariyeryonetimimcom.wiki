@@ -2,7 +2,7 @@
 1. Kayıt ol (Abdulbaki bayram)
 2. Giriş yap (Abdulbaki bayram)
 3. Profil oluşturma (Abdulbaki bayram)
-4. Kişileri Ekleme (Abdulbaki bayram)
+4. Takip Etme (Abdulbaki bayram)
 5. İş Filtreleme (Abdulbaki bayram)
 6. İş başvurusu (Kağan Koyuncu)
 7. Etkinlik Sayfası Oluşturma (Kağan Koyuncu)
