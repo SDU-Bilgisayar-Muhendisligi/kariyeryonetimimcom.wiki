@@ -1,3 +1,6 @@
+Front End Çatısı : Svelte
+
+Site linki : [KariyerYönetimim](https://kariyeryonetimimcom.vercel.app/)
 # Abdulbaki Bayram Tasarımlar
 1. Önerilen Şirketler Sayfası
 2. Şirket Sayfası
