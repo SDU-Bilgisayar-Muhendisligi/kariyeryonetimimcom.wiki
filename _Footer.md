@@ -1,1 +1,0 @@
-[Kağan Koyuncu Dökümantasyon](https://kaan-koyuncus-organization.gitbook.io/untitled/gelistirici-dokumani/is-ilani-olusturma)
